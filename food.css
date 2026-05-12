@@ -1,0 +1,249 @@
+ body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    color: rgb(233, 228, 228);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.logo img{
+    width: 60px;
+}
+
+.headerbar{
+    display: none;
+    color: beige;
+}
+
+.searchicon{
+    display: block;
+    color: beige;
+}
+
+.bar{
+    display: none;
+    color: beige;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0 7vw;
+    background-color: rgb(42, 13, 3);;
+    border-bottom: 2px solid rgba(254, 246, 246, 0.372);
+    box-shadow: 0 2px 20px lightslategray;
+    color: whitesmoke;
+}
+
+.header ul{
+    display: flex;
+    align-items: center;
+    color: rgb(228, 218, 218);
+}
+
+.header ul li:hover{
+    color: rgb(152, 38, 38);
+}
+
+.nav ul li{
+    padding: 0 15px;
+    font-size: 14px;
+    font-weight: bold;
+    color: beige;
+}
+
+.account{
+    flex: 0.1
+}
+
+.account ul{
+    display: flex;
+    justify-content: end;
+}
+.account ul li{
+    padding: 0 15px;
+    font-size: 18px;
+}
+.bar li:hover{
+    color:rgba(171, 35, 35, 0.616);
+}
+.search{
+    display: none;
+    width: 200px;
+    justify-content: center;
+}
+.search input{
+    width: 100%;
+    outline: none;
+    border: none;
+    padding: 5px;
+}
+.srchicon{
+
+    background-color:white; 
+    display: block;
+    cursor: pointer;
+    padding: 4px 5px;
+}
+
+ 
+ .food-items{
+        margin: 70px 0;
+        padding: 10px 10px 0;
+        padding-top: 20px;
+        background-color: white;
+        border-radius: 30px;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin-top: 30px;
+        gap: 20px;
+    }
+
+    .item{
+        width: 200px;
+        padding: 5px;
+        margin: 100%;
+        padding-bottom: 30px;
+        text-align: center;
+        color: black;
+         border: 2px solid black;
+         box-sizing: border-box;
+         box-shadow: 0 0 10px;
+         border-radius: 30px;
+         
+    }
+
+    .item div{
+        height: 130px;
+    }
+
+    .item img{
+       width: 160px;
+       margin-bottom: 15px; 
+    }
+
+    .item p{
+        font-size: 12px;
+        margin-top: 15px;
+        margin-bottom: 10px;
+        color: black;
+    }
+
+    .item h3{
+        color: black;
+    }
+
+    .item h4{
+        color: red;
+    }
+
+    .flex-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+div p{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.footer{
+    padding: 60px 0;
+    border-top: 2px solid rgba(185, 66, 66, 0.911);
+    background-color: rgba(5, 4, 4, 0.683);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.footer-1 p{
+    cursor: pointer;
+    font-size: 14px;
+    padding: 2px;
+    color: rgb(223, 213, 203);
+}
+
+.footer-1 div address{
+    text-align: center;
+}
+
+.footer-1 div{
+    text-align: center;
+}
+.footer-1 div h1{
+    align-items: center;
+}
+
+.footer-1 div p{
+    font-size: 14px;
+    font-style: italic;
+    font-display: inline-block;
+    align-items: center;
+}
+
+.footer-1 div2{
+    padding-top: -100%;
+    
+}
+
+
+
+    @media (max-width: 768px) {  
+  .header .nav, .header .account { display: none; }
+  .search { width: 60vw; }
+  .bar { display: block; cursor: pointer; }
+  .headerbar{ 
+    overflow: hidden; 
+    display: flex; 
+    flex-direction: column; 
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    bottom: 0; 
+    right:-100%;
+    transition: all 0.5s; 
+    background-color: rgb(241, 224, 224); 
+  }
+  .headerbar .account , .headerbar .nav{ 
+    display: none; 
+    font-size: 18px; 
+  }
+  .bar .fa-xmark{
+    display: none;
+    top: 20px;
+    right: 5;
+    position: absolute;
+    font-size: 25px;
+  }
+  .headerbar .nav ul{
+    flex-direction: column;
+    margin-top: 10px;
+    text-align: center;
+  }
+  .headerbar .nav li{
+    width: 96vw;
+    margin: 10px 0;
+    padding: 15px, 30px;
+    box-shadow: 0 2px 15px rgb(241, 224, 224);
+    font-size: 15px;
+    margin-top: 5px;
+  }
+  .headerbar .account{
+    line-height:40px;
+    margin-top: 60px;
+    background-color: rgb(42, 13, 3);
+    padding: 15px;
+  }
+  .headerbar .account ul{
+    justify-content: space-between;
+  }
+}

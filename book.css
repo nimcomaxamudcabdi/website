@@ -1,0 +1,88 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      display: flex;
+      background: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .form-section {
+        padding: 30px;
+      width: 400px;
+    }
+
+    .form-section h2 {
+      margin-bottom: 20px;
+    }
+
+    .form-section label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    .form-section input,.form-section select,
+    .form-section textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .form-section textarea {
+      resize: vertical;
+      height: 60px;
+    }
+
+    .form-section .checkbox {
+      margin-top: 15px;
+      display: flex;
+      align-items: center;
+    }
+    .form-section .checkbox input {
+      margin-right: 10px;
+    }
+
+    .form-section button {
+      margin-top: 20px;
+      background-color: #f76b1c;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .image-section {
+      background: #fff;
+      background: #fff;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .image-section img {
+      max-width: 250px;
+      height: auto;
+    }
+
+
+
+
+
+
+
